@@ -4,6 +4,8 @@ Code, input data and calculated energies for the manuscript on DFT descriptors o
 Cannabaceae metabolites (BDE, IP, PDE, PA and ETE for the HAT, SET-PT and SPLET mechanisms) and on the ABTS and
 DPPH assays of *Cannabis sativa* and *Humulus lupulus* extracts.
 
+Archived version (v1.0.0) on Zenodo: https://doi.org/10.5281/zenodo.25062726
+
 [Manuscript citation and DOI to be added when published.]
 
 ## What can be reproduced, and how
